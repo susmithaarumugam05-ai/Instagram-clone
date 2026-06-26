@@ -1,0 +1,178 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/id/237/600/600",
+      "caption": "Enjoying the beautiful sunset 🌅",
+      "likes": 245,
+      "comments": 18,
+      "timestamp": "2026-08-15T18:30:00Z"
+    },
+    {
+      "id": "2",
+      "username": "emma_watson",
+      "profilePic": "https://i.pravatar.cc/150?img=5",
+      "image": "https://picsum.photos/id/1015/600/600",
+      "caption": "Weekend adventure in the mountains ⛰️",
+      "likes": 532,
+      "comments": 42,
+      "timestamp": "2026-08-14T10:15:00Z"
+    },
+    {
+      "id": "3",
+      "username": "alex_tech",
+      "profilePic": "https://i.pravatar.cc/150?img=8",
+      "image": "https://picsum.photos/id/180/600/600",
+      "caption": "Working on a new React project 💻",
+      "likes": 321,
+      "comments": 27,
+      "timestamp": "2026-08-13T14:45:00Z"
+    },
+    {
+      "id": "4",
+      "username": "sophia_travels",
+      "profilePic": "https://i.pravatar.cc/150?img=10",
+      "image": "https://picsum.photos/id/1043/600/600",
+      "caption": "Beach vibes all day 🏖️",
+      "likes": 874,
+      "comments": 63,
+      "timestamp": "2026-08-12T09:20:00Z"
+    },
+    {
+      "id": "5",
+      "username": "foodie_life",
+      "profilePic": "https://i.pravatar.cc/150?img=12",
+      "image": "https://picsum.photos/id/1080/600/600",
+      "caption": "Homemade pasta for dinner 🍝",
+      "likes": 456,
+      "comments": 35,
+      "timestamp": "2026-08-11T19:10:00Z"
+    },
+    {
+      "id": "6",
+      "username": "fitness_pro",
+      "profilePic": "https://i.pravatar.cc/150?img=15",
+      "image": "https://picsum.photos/id/1005/600/600",
+      "caption": "Morning workout completed 💪",
+      "likes": 678,
+      "comments": 50,
+      "timestamp": "2026-08-10T06:30:00Z"
+    }
+  ],
+  "profile": {
+    "id": 6,
+    "username": "susmitha",
+    "profilePic": "https://i.pravatar.cc/105?img=13",
+    "image": "https://picsum.photos/id/1005/600/600",
+    "caption": "Morning workout completed 💪",
+    "likes": 678,
+    "comments": 50,
+    "timestamp": "2026-08-10T06:30:00Z"
+  },
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "nature_lover",
+      "fullName": "Sophia Green",
+      "profilePic": "https://i.pravatar.cc/150?img=21",
+      "followedBy": "john_doe"
+    },
+    {
+      "id": "2",
+      "username": "travel_with_me",
+      "fullName": "Ryan Carter",
+      "profilePic": "https://i.pravatar.cc/150?img=22",
+      "followedBy": "emma_watson"
+    },
+    {
+      "id": "3",
+      "username": "coding_hub",
+      "fullName": "Alex Morgan",
+      "profilePic": "https://i.pravatar.cc/150?img=23",
+      "followedBy": "alex_tech"
+    },
+    {
+      "id": "4",
+      "username": "fitness_daily",
+      "fullName": "Emma Scott",
+      "profilePic": "https://i.pravatar.cc/150?img=24",
+      "followedBy": "fitness_pro"
+    },
+    {
+      "id": "5",
+      "username": "food_journey",
+      "fullName": "David Lee",
+      "profilePic": "https://i.pravatar.cc/150?img=25",
+      "followedBy": "foodie_life"
+    },
+    {
+      "id": "6",
+      "username": "artistic_mind",
+      "fullName": "Olivia Brown",
+      "profilePic": "https://i.pravatar.cc/150?img=26",
+      "followedBy": "sophia_travels"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/id/1011/300/500"
+    },
+    {
+      "id": "2",
+      "username": "emma_watson",
+      "profilePic": "https://i.pravatar.cc/150?img=5",
+      "image": "https://picsum.photos/id/1015/300/500"
+    },
+    {
+      "id": "3",
+      "username": "alex_tech",
+      "profilePic": "https://i.pravatar.cc/150?img=8",
+      "image": "https://picsum.photos/id/180/300/500"
+    },
+    {
+      "id": "4",
+      "username": "sophia_travels",
+      "profilePic": "https://i.pravatar.cc/150?img=10",
+      "image": "https://picsum.photos/id/1043/300/500"
+    },
+    {
+      "id": "5",
+      "username": "foodie_life",
+      "profilePic": "https://i.pravatar.cc/150?img=12",
+      "image": "https://picsum.photos/id/1080/300/500"
+    },
+    {
+      "id": "6",
+      "username": "fitness_pro",
+      "profilePic": "https://i.pravatar.cc/150?img=15",
+      "image": "https://picsum.photos/id/1005/300/500"
+    }
+  ],
+  "followers": [
+    {
+      "id": "3",
+      "username": "alex_99",
+      "fullName": "Alex Johnson",
+      "profilePic": "https://i.pravatar.cc/150?img=3",
+      "isFollowing": true
+    },
+    {
+      "id": "7",
+      "username": "daniel_k",
+      "fullName": "Daniel King",
+      "profilePic": "https://i.pravatar.cc/150?img=7",
+      "isFollowing": true
+    },
+    {
+      "id": "h7KeoMu4ho0",
+      "username": "nature_lover",
+      "profilePic": "https://i.pravatar.cc/150?img=21"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
